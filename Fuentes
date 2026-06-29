@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Fuentes del proyecto</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            max-width:800px;
+            margin:40px auto;
+            padding:20px;
+            line-height:1.7;
+            background:#f7f7f7;
+        }
+        h1{
+            color:#1c7c54;
+        }
+        a{
+            color:#0077cc;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Fuentes</h1>
+
+<p>Las siguientes fuentes respaldan la información presentada en el póster:</p>
+
+<ol>
+    <li><a href="https://ejemplo1.com">Fuente 1</a></li>
+    <li><a href="https://ejemplo2.com">Fuente 2</a></li>
+    <li><a href="https://ejemplo3.com">Fuente 3</a></li>
+    <li><a href="https://ejemplo4.com">Fuente 4</a></li>
+    <li><a href="https://ejemplo4.com">Fuente 5</a></li>
+</ol>
+
+<p>Última actualización: junio de 2026.</p>
+
+</body>
+</html>
